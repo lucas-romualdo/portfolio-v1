@@ -1,0 +1,1331 @@
+/* IMPORTS E VARIÁVEIS             */
+/* -----------------------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto+Mono:wght@400;700&display=swap');
+
+:root {
+    --color-background: #121212;
+<<<<<<< HEAD
+    --color-surface: #1E1E1E; /* Cor de fundo para cards e elementos */
+    --color-primary: #ADFF2F; /* Verde-limão neon */
+=======
+    --color-surface: #1E1E1E;
+    /* Cor de fundo para cards e elementos */
+    --color-primary: #ADFF2F;
+    /* Verde-limão neon */
+>>>>>>> 27831e0 (atualização das páignas)
+    --color-text-primary: #F0F0F0;
+    --color-text-secondary: #A0A0A0;
+    --color-border: #333333;
+
+    --font-heading: 'Roboto Mono', monospace;
+    --font-body: 'Poppins', sans-serif;
+}
+
+
+/* -----------------------------------------*/
+/* RESET E ESTILOS GLOBAIS         */
+/* -----------------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+<<<<<<< HEAD
+h1, h2, h3, h4 {
+=======
+h1,
+h2,
+h3,
+h4 {
+>>>>>>> 27831e0 (atualização das páignas)
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+<<<<<<< HEAD
+h1 { font-size: clamp(2rem, 5vw, 3rem); }
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 1rem; }
+h3 { font-size: clamp(1.2rem, 3vw, 1.5rem); margin-bottom: 0.75rem; color: var(--color-primary); }
+=======
+h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+    margin-bottom: 0.75rem;
+    color: var(--color-primary);
+}
+>>>>>>> 27831e0 (atualização das páignas)
+
+p {
+    margin-bottom: 1rem;
+    color: var(--color-text-secondary);
+<<<<<<< HEAD
+    max-width: 65ch; /* Melhora a legibilidade */
+=======
+    max-width: 65ch;
+    /* Melhora a legibilidade */
+>>>>>>> 27831e0 (atualização das páignas)
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: white;
+}
+
+section {
+    padding: 6rem 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+/* -----------------------------------------*/
+/* BOTÕES E UTILITÁRIOS           */
+/* -----------------------------------------*/
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    background-color: var(--color-primary);
+    color: #000;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    border-radius: 5px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(173, 255, 47, 0.3);
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 0.75rem 1.8rem;
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: #000;
+}
+
+
+/* -----------------------------------------*/
+/* CABEÇALHO E NAVEGAÇÃO         */
+/* -----------------------------------------*/
+.main-header {
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    background-color: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    width: 100%;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.main-nav .logo {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 2rem;
+}
+
+.main-nav a {
+    font-weight: 600;
+}
+
+
+/* ---------------------------------------- */
+/* SEÇÕES ESPECÍFICAS          */
+/* -----------------------------------------*/
+
+/* Seção Hero */
+.hero-section .container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.hero-section .stats p {
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+    font-size: 0.9rem;
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.hero-section small {
+    color: var(--color-text-secondary);
+    font-style: italic;
+}
+
+
+/* Seção Portfólio */
+.portfolio-grid {
+    display: grid;
+<<<<<<< HEAD
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+=======
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    /* 4 colunas em telas grandes, ajusta para menores */
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+>>>>>>> 27831e0 (atualização das páignas)
+.portfolio-item {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+<<<<<<< HEAD
+.portfolio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+.portfolio-item figcaption {
+    padding: 1.5rem;
+}
+.portfolio-item h3 {
+    margin-bottom: 1rem;
+}
+=======
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.portfolio-item figcaption {
+    padding: 1.5rem;
+}
+
+.portfolio-item h3 {
+    margin-bottom: 1rem;
+}
+
+>>>>>>> 27831e0 (atualização das páignas)
+.portfolio-item ul {
+    list-style: '✓ ';
+    padding-left: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--color-text-secondary);
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.portfolio-item .tag {
+    display: inline-block;
+    background-color: var(--color-border);
+    color: var(--color-primary);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-family: var(--font-heading);
+    margin-bottom: 1rem;
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.portfolio-actions {
+    text-align: center;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+/* Seção Serviços */
+<<<<<<< HEAD
+.services-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+=======
+.services-swiper {
+    margin-bottom: 3rem;
+    padding-bottom: 4rem;
+    /* Espaço para a paginação e setas */
+}
+
+.services-swiper .swiper-wrapper {
+    align-items: stretch;
+    /* Garante que os cards tenham a mesma altura */
+}
+
+.services-swiper .swiper-slide {
+    width: auto;
+    /* Swiper calculará a largura com base em slidesPerView */
+}
+
+.service-item {
+    height: auto;
+    /* Permite que o Swiper gerencie a altura */
+}
+
+>>>>>>> 27831e0 (atualização das páignas)
+.service-item {
+    background-color: var(--color-surface);
+    padding: 2rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+<<<<<<< HEAD
+}
+=======
+    display: flex;
+    flex-direction: column;
+}
+
+.service-item p {
+    flex-grow: 1;
+}
+
+.service-item .read-more {
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.services-swiper .swiper-pagination-bullet-active {
+    background-color: var(--color-primary);
+}
+
+>>>>>>> 27831e0 (atualização das páignas)
+.service-actions {
+    text-align: center;
+}
+
+
+/* Seção CTA */
+.cta-section {
+    background-color: var(--color-surface);
+    text-align: center;
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.cta-section .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+/* Seção Reviews */
+<<<<<<< HEAD
+.reviews-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+=======
+.reviews-swiper-container {
+    position: relative;
+}
+
+.reviews-swiper-container::before,
+.reviews-swiper-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 200px;
+    /* Largura do gradiente */
+    z-index: 2;
+    pointer-events: none;
+    /* Permite clicar/arrastar através do gradiente */
+}
+
+.reviews-swiper-container::before {
+    left: 0;
+    background: linear-gradient(to right, var(--color-background), rgba(18, 18, 18, 0));
+}
+
+.reviews-swiper-container::after {
+    right: 0;
+    background: linear-gradient(to left, var(--color-background), rgba(18, 18, 18, 0));
+}
+
+.reviews-swiper {
+    padding-bottom: 4rem;
+    /* Espaço para a paginação */
+    margin-bottom: 2rem;
+}
+
+>>>>>>> 27831e0 (atualização das páignas)
+.review-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    padding: 2rem;
+    border-radius: 8px;
+<<<<<<< HEAD
+}
+=======
+    height: auto;
+    /* Garante que o Swiper controle a altura */
+    display: flex;
+    flex-direction: column;
+}
+
+.review-card blockquote {
+    flex-grow: 1;
+    /* Faz a citação ocupar o espaço disponível */
+}
+
+>>>>>>> 27831e0 (atualização das páignas)
+.review-card blockquote p {
+    font-style: italic;
+    color: var(--color-text-primary);
+    border-left: 3px solid var(--color-primary);
+    padding-left: 1.5rem;
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.review-card figcaption {
+    margin-top: 1rem;
+    text-align: right;
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.review-card figcaption p {
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+    color: var(--color-text-primary);
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.review-actions {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+<<<<<<< HEAD
+/* Seção Parceiros */
+.partners-section h2 { text-align: center; }
+.partner-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+.partner-logos img {
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: filter 0.3s ease, opacity 0.3s ease;
+}
+.partner-logos img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+=======
+/* Estilos para os controles do Swiper */
+.reviews-swiper .swiper-pagination-bullet {
+    background-color: var(--color-text-secondary);
+}
+
+.reviews-swiper .swiper-pagination-bullet-active {
+    background-color: var(--color-primary);
+}
+
+
+/* Seção Parceiros */
+.partners-section h2 {
+    text-align: center;
+}
+
+.partners-logos-container {
+    position: relative;
+    margin-top: 3rem;
+}
+
+.partners-logos-container::before,
+.partners-logos-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100px;
+    z-index: 2;
+    pointer-events: none;
+    /* Permite clicar através do gradiente */
+}
+
+.partners-logos-container::before {
+    left: 0;
+    background: linear-gradient(to right, var(--color-background), rgba(18, 18, 18, 0));
+}
+
+.partners-logos-container::after {
+    right: 0;
+    background: linear-gradient(to left, var(--color-background), rgba(18, 18, 18, 0));
+}
+
+.partners-swiper {}
+
+.partners-swiper .swiper-wrapper {
+    align-items: center;
+    /* Centraliza verticalmente os logos de alturas diferentes */
+    transition-timing-function: linear !important;
+    /* Garante o movimento contínuo e sem pausas */
+}
+
+.partners-swiper .swiper-slide {
+    text-align: center;
+    width: auto;
+    /* Deixa o Swiper calcular a largura de cada slide */
+}
+
+.partners-swiper img {
+    max-width: 150px;
+    /* Limita o tamanho máximo do logo */
+    height: auto;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: filter 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+
+.partners-swiper img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.1);
+>>>>>>> 27831e0 (atualização das páignas)
+}
+
+/* Seção Contato */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    align-items: flex-start;
+}
+<<<<<<< HEAD
+.contact-info address ul { display: flex; flex-direction: column; gap: 1rem; }
+.contact-info strong { color: var(--color-primary); }
+
+.contact-form form { display: flex; flex-direction: column; gap: 1.5rem; }
+.contact-form input, .contact-form textarea {
+=======
+
+.contact-info address ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-info strong {
+    color: var(--color-primary);
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+>>>>>>> 27831e0 (atualização das páignas)
+    width: 100%;
+    padding: 0.8rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+}
+<<<<<<< HEAD
+.contact-form input:focus, .contact-form textarea:focus {
+=======
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+>>>>>>> 27831e0 (atualização das páignas)
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 10px rgba(173, 255, 47, 0.3);
+}
+<<<<<<< HEAD
+.contact-form .form-microcopy { font-size: 0.8rem; margin-top: 1rem; }
+=======
+
+.contact-form .form-microcopy {
+    font-size: 0.8rem;
+    margin-top: 1rem;
+}
+>>>>>>> 27831e0 (atualização das páignas)
+
+
+/* -----------------------------------------*/
+/* RODAPÉ                 */
+/* -----------------------------------------*/
+
+.main-footer {
+    background: var(--color-surface);
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+    border-top: 1px solid var(--color-border);
+}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+<<<<<<< HEAD
+.footer-container h3, .footer-container h4 {
+=======
+
+.footer-container h3,
+.footer-container h4 {
+>>>>>>> 27831e0 (atualização das páignas)
+    font-size: 1.2rem;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+<<<<<<< HEAD
+.footer-container ul { display: flex; flex-direction: column; gap: 0.5rem; }
+.footer-container a:hover { color: white; }
+=======
+
+.footer-container ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-container a:hover {
+    color: white;
+}
+>>>>>>> 27831e0 (atualização das páignas)
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+}
+
+/* -----------------------------------------*/
+/* DESIGN RESPONSIVO           */
+/* -----------------------------------------*/
+
+/* Telas de tablet */
+@media (max-width: 992px) {
+<<<<<<< HEAD
+    .reviews-grid, .contact-container {
+=======
+    .contact-container {
+>>>>>>> 27831e0 (atualização das páignas)
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Telas de celular */
+@media (max-width: 768px) {
+<<<<<<< HEAD
+    section { padding: 4rem 0; }
+    
+    .main-nav { flex-direction: column; gap: 1rem; }
+    .main-nav ul { padding-top: 1rem; }
+
+    .portfolio-actions, .review-actions {
+        flex-direction: column;
+    }
+
+    .footer-container { text-align: center; }
+}
+/* Estilo para o cursor do efeito de digitação */
+.typed-cursor {
+    color: var(--color-primary); /* Usa a variável de cor que já definimos */
+=======
+    section {
+        padding: 4rem 0;
+    }
+
+    .main-nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .main-nav ul {
+        padding-top: 1rem;
+    }
+
+    .portfolio-actions,
+    .review-actions {
+        flex-direction: column;
+    }
+
+    .footer-container {
+        text-align: center;
+    }
+}
+
+/* Estilo para o cursor do efeito de digitação */
+.typed-cursor {
+    color: var(--color-primary);
+    /* Usa a variável de cor que já definimos */
+>>>>>>> 27831e0 (atualização das páignas)
+    font-weight: bold;
+    animation: typedjsBlink 0.7s infinite;
+}
+
+@keyframes typedjsBlink {
+<<<<<<< HEAD
+  50% { opacity: 0.0; }
+=======
+    50% {
+        opacity: 0.0;
+    }
+>>>>>>> 27831e0 (atualização das páignas)
+}
+
+/* -----------------------------------------*/
+/* == PÁGINA DE SERVIÇO (UX/UI DESIGN) == */
+/* -----------------------------------------*/
+
+/* Título principal da página de serviço */
+.page-title {
+    text-align: center;
+<<<<<<< HEAD
+    padding: 4rem 0 2rem 0; /* Menos padding que uma seção normal */
+}
+
+.page-title p {
+    margin: 1rem auto 0 auto; /* Centraliza o parágrafo */
+=======
+    padding: 4rem 0 2rem 0;
+    /* Menos padding que uma seção normal */
+}
+
+.page-title p {
+    margin: 1rem auto 0 auto;
+    /* Centraliza o parágrafo */
+>>>>>>> 27831e0 (atualização das páignas)
+    color: var(--color-text-primary);
+    font-size: 1.1rem;
+}
+
+/* Seção de detalhes do serviço (imagem + texto) */
+.service-details-section .grid-2-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.service-details-section .service-image-block img {
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+}
+
+/* Lista de Definição (DL) para os entregáveis */
+<<<<<<< HEAD
+.service-deliverables dt { /* O "título" do item, ex: "Pesquisa e Estratégia" */
+=======
+.service-deliverables dt {
+    /* O "título" do item, ex: "Pesquisa e Estratégia" */
+>>>>>>> 27831e0 (atualização das páignas)
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-top: 1.5rem;
+}
+
+<<<<<<< HEAD
+.service-deliverables dd { /* A descrição do item */
+    margin-left: 0; /* Reseta o recuo padrão */
+=======
+.service-deliverables dd {
+    /* A descrição do item */
+    margin-left: 0;
+    /* Reseta o recuo padrão */
+>>>>>>> 27831e0 (atualização das páignas)
+    color: var(--color-text-secondary);
+}
+
+/* Seção do processo passo a passo */
+.process-section {
+<<<<<<< HEAD
+    background-color: var(--color-surface); /* Dá um destaque para a seção */
+}
+
+.process-list {
+    list-style: none; /* Remove os números padrão da lista ordenada */
+    counter-reset: process-counter; /* Inicia um contador CSS */
+=======
+    background-color: var(--color-surface);
+    /* Dá um destaque para a seção */
+}
+
+.process-list {
+    list-style: none;
+    /* Remove os números padrão da lista ordenada */
+    counter-reset: process-counter;
+    /* Inicia um contador CSS */
+>>>>>>> 27831e0 (atualização das páignas)
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.process-item {
+    position: relative;
+<<<<<<< HEAD
+    padding-left: 4rem; /* Espaço para o número estilizado */
+=======
+    padding-left: 4rem;
+    /* Espaço para o número estilizado */
+>>>>>>> 27831e0 (atualização das páignas)
+    border-left: 2px solid var(--color-border);
+    padding: 1.5rem 1.5rem 1.5rem 4rem;
+}
+
+/* Estilização do número do passo a passo (usando o contador) */
+.process-item::before {
+<<<<<<< HEAD
+    counter-increment: process-counter; /* Incrementa o contador a cada item */
+    content: counter(process-counter); /* Exibe o valor do contador */
+    position: absolute;
+    left: -1.75rem; /* Posiciona o número sobre a borda */
+    top: 1.5rem;
+    
+=======
+    counter-increment: process-counter;
+    /* Incrementa o contador a cada item */
+    content: counter(process-counter);
+    /* Exibe o valor do contador */
+    position: absolute;
+    left: -1.75rem;
+    /* Posiciona o número sobre a borda */
+    top: 1.5rem;
+
+>>>>>>> 27831e0 (atualização das páignas)
+    /* Estilo do círculo */
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: var(--color-background);
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+    border-radius: 50%;
+<<<<<<< HEAD
+    
+=======
+
+>>>>>>> 27831e0 (atualização das páignas)
+    /* Centraliza o número dentro do círculo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Estilo da fonte */
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.process-item h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* Ajustes responsivos para a página de serviço */
+@media (max-width: 992px) {
+    .service-details-section .grid-2-cols {
+<<<<<<< HEAD
+        grid-template-columns: 1fr; /* Colunas empilhadas em telas menores */
+=======
+        grid-template-columns: 1fr;
+        /* Colunas empilhadas em telas menores */
+>>>>>>> 27831e0 (atualização das páignas)
+    }
+}
+
+/* --- ESTILOS DA SEÇÃO DE CONTATO --- */
+
+/* Wrapper principal da seção de contato */
+.contact-section {
+    padding: 80px 0;
+}
+
+/* Layout em grid para dividir informações e formulário */
+.contact-container {
+    display: grid;
+    /* Cria duas colunas, a segunda um pouco maior */
+    grid-template-columns: 1fr 1.2fr;
+<<<<<<< HEAD
+    gap: 60px; /* Espaço entre as colunas */
+    align-items: flex-start; /* Alinha os itens no topo */
+=======
+    gap: 60px;
+    /* Espaço entre as colunas */
+    align-items: flex-start;
+    /* Alinha os itens no topo */
+>>>>>>> 27831e0 (atualização das páignas)
+}
+
+/* Estilos para a coluna da esquerda (informações) */
+.contact-info h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.contact-info .intro-text {
+    color: #aaa;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+.contact-info address ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info address li {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+    font-size: 1rem;
+}
+
+/* Ícones de contato */
+.contact-info address i {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-top: 5px;
+}
+
+.contact-info address strong {
+    display: block;
+    color: var(--text-color);
+}
+
+<<<<<<< HEAD
+.contact-info address a, 
+=======
+.contact-info address a,
+>>>>>>> 27831e0 (atualização das páignas)
+.contact-info address span {
+    color: #aaa;
+}
+
+/* Estilos para a coluna da direita (formulário) */
+.contact-form-wrapper {
+    border: 1px solid var(--border-color);
+    padding: 40px;
+<<<<<<< HEAD
+    background-color: #141414; /* Um fundo sutilmente mais claro */
+=======
+    background-color: #141414;
+    /* Um fundo sutilmente mais claro */
+>>>>>>> 27831e0 (atualização das páignas)
+}
+
+/* Agrupamento de label e input */
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--input-bg-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    font-family: 'Space Mono', monospace;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+/* Efeito de foco nos campos do formulário */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+/* Texto pequeno abaixo do formulário */
+.form-microcopy {
+    font-size: 0.8rem;
+    color: #888;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Botão secundário (ex: Chamar no WhatsApp) */
+.btn-secondary {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    margin-top: 15px;
+    text-align: center;
+    font-weight: 700;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: #000;
+}
+
+
+/* --- RESPONSIVIDADE PARA A SEÇÃO DE CONTATO --- */
+
+/* Para telas menores que 992px (tablets) */
+@media (max-width: 992px) {
+    .contact-container {
+        /* As colunas ficam uma sobre a outra */
+        grid-template-columns: 1fr;
+    }
+<<<<<<< HEAD
+=======
+
+    /* Ajuste para o grid do portfólio em telas menores */
+    .portfolio-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+}
+
+/* ======================================================= */
+/* == ESTILOS ADICIONAIS PARA A PÁGINA DE PROJETOS == */
+/* Adicione este código ao FINAL do seu CSS existente.   */
+/* ======================================================= */
+
+/* Estilo para o título principal da seção de projetos */
+.showcases-section h1 {
+    text-align: center;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    margin-bottom: 2rem;
+}
+
+/* Container para os botões de filtro */
+.filter-buttons {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Estilo dos botões de filtro (formato pílula) */
+.filter-buttons button {
+    background: none;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+    padding: 0.5rem 1.5rem;
+    margin: 0 0.5rem;
+    cursor: pointer;
+    border-radius: 20px;
+    /* Deixa os botões arredondados */
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+/* Estilo para o botão ativo/hover */
+.filter-buttons button.active,
+.filter-buttons button:hover {
+    background-color: var(--color-primary);
+    color: #000;
+    /* Texto preto para contraste com o verde */
+    border-color: var(--color-primary);
+}
+
+
+/* O novo grid específico para esta página */
+.showcase-project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* Define 2 colunas */
+    gap: 1.5rem;
+}
+
+/* Estilo dos cards de projeto */
+.showcase-project-grid .showcase-card {
+    background-color: var(--color-surface);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.showcase-project-grid .showcase-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.showcase-project-grid .showcase-card .showcase-info {
+    padding: 1.5rem;
+    text-align: left;
+}
+
+/* O título dentro do card não precisa ser verde */
+.showcase-project-grid .showcase-card h3 {
+    color: var(--color-text-primary);
+    margin-bottom: 0;
+}
+
+/* A "mágica" para o card grande ocupar mais espaço */
+.showcase-project-grid .showcase-card.large {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    /* Faz o item ocupar 2 linhas de altura */
+}
+
+/* Ajuste responsivo para o novo grid */
+@media (max-width: 768px) {
+    .showcase-project-grid {
+        grid-template-columns: 1fr;
+        /* Todos os itens em uma única coluna */
+    }
+
+    /* Em telas pequenas, o card grande volta ao normal */
+    .showcase-project-grid .showcase-card.large {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+/* ======================================================= */
+/* == ESTILOS ADICIONAIS PARA A PÁGINA 'LUMIN'       == */
+/* Adicione este código ao FINAL do seu CSS existente.     */
+/* ======================================================= */
+
+/* Snippet de código no header */
+.header-code-snippet {
+    font-family: var(--font-heading);
+    color: #6a6a6a;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #252525;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    display: none; /* Escondido em telas pequenas */
+}
+
+/* Hero Section específica */
+.lumin-hero {
+    padding-top: 6rem;
+    padding-bottom: 2rem;
+    text-align: left;
+}
+
+.lumin-hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+/* Grid da Seção "Mastering" */
+.mastering-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.mastering-image-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.mastering-image-grid .img-large {
+    grid-column: 1 / -1; /* Ocupa todas as colunas */
+}
+
+/* Lista com checkmarks verdes */
+.checklist li {
+    padding-left: 2rem;
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.checklist li::before {
+    content: '✓';
+    color: var(--color-primary);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.2rem;
+}
+
+/* Seção de Crônicas */
+.chronicles-section p:first-of-type {
+    margin-bottom: 3rem; /* Mais espaço após o parágrafo inicial */
+}
+.chronicles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+/* Grid da Seção "Excellence" */
+.excellence-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.lumin-box {
+    background-color: var(--color-primary);
+    padding: 5rem;
+    display: inline-block;
+}
+
+.lumin-box .logo-text {
+    font-family: var(--font-heading);
+    color: #000;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+/* Lista simples de processo */
+.process-list-simple .process-item-simple {
+    border-bottom: 1px solid var(--color-border);
+    padding: 1.5rem 0;
+}
+
+.process-list-simple .process-item-simple h4 {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    color: var(--color-text-primary);
+    font-weight: 600;
+}
+
+.process-list-simple .process-item-simple p {
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+}
+
+
+/* --- Ajustes Responsivos para os novos layouts --- */
+@media (max-width: 992px) {
+    .mastering-grid,
+    .excellence-grid {
+        grid-template-columns: 1fr;
+    }
+    .header-code-snippet {
+       display: block; /* Mostra em telas menores */
+       position: static;
+       transform: none;
+       text-align: center;
+       margin-top: 1rem;
+    }
+    .main-header {
+      padding-bottom: 1rem;
+    }
+    .main-nav {
+      flex-direction: row; /* Mantém lado a lado em tablet */
+    }
+}
+
+@media (max-width: 768px) {
+    .main-nav {
+        flex-direction: column; /* Empilha no mobile */
+    }
+    .header-code-snippet {
+       margin-top: 0; /* Ajusta espaço no mobile */
+    }
+>>>>>>> 27831e0 (atualização das páignas)
+}
